@@ -2,7 +2,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: app-deploy
+  name: devopsapp
   namespace: webapps
 spec:
   replicas: 2
@@ -26,7 +26,7 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: app-svc
+  name: appsvc
   namespace: webapps
 spec:
   type: LoadBalancer
