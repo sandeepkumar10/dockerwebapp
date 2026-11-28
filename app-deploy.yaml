@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: cont1
-          image: sandeepkr98/webapp:app-v3
+          image: sandeepkr98/webapp:app-v4
           ports:
             - containerPort: 8080
 
