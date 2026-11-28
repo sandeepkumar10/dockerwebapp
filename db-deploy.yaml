@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: cont1
-          image: sandeepkr98/webapp:db-v2
+          image: sandeepkr98/webapp:db-v3
           ports:
             - containerPort: 3306
           envFrom:
