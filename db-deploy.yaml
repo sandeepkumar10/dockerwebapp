@@ -2,7 +2,7 @@
 apiVersion: apps/v1
 kind: StatefulSet
 metadata:
-  name: db-deploy
+  name: devopsapp
   namespace: webapps
 spec:
   serviceName: db-svc
@@ -29,7 +29,7 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: db-svc
+  name: dbsvc
   namespace: webapps
 spec:
   clusterIP: None
