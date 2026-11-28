@@ -9,6 +9,6 @@ EXPOSE 8080
 
 RUN rm -rf ./webapps/*
 
-COPY target/vprofile-v2.war ./webapps/ROOT.war
+COPY target/vprofile*.war ./webapps/ROOT.war
 
 CMD ["catalina.sh", "run"]
